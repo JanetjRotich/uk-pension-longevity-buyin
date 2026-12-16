@@ -21,7 +21,8 @@ I will use UK mortality data from the ONS and the CMI, which shows how likely pe
 - On the chart we can see that at age 70, the male mortality rate is higher than the female rate. 
 - The male mortality rate is 0.019 which means that about 1.9 in every 100 men aged 70 die within the year against about 1.2 in 100 women (0.0124). 
 - The mortality rate for both male and female stay very low and rise slowly until about age 70, and then curves upward much faster.
-![UK mortality rates by age, 2023-2025](output/UK MORTALITY RATES BY AGE.png)
+  
+  ![UK mortality rates by age, 2023-2025](output/UKMORTALITYRATESBYAGE.png)
 
 
 
