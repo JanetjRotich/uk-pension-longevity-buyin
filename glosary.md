@@ -6,3 +6,4 @@
 - **Liability:** This is the total amount a scheme owes its members in future pensions, valued in today's money.
 - **Discount Rate:**  Is a percentage applied to a future pension payment to determine its present value. The higher the discount rate the lower the present value and thus the scheme's liability is lower and vice versa. This is why we need to test both higher and lower rates.
 - **Buy-In:** It is when a pension scheme pays an insurer to cover its pension payment. The scheme is still responsible for paying members, but the insurer carries the risk that people will live longer than expected
+-**lx:** It is the number of people alive at age x in a life table.
