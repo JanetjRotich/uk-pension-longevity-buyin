@@ -29,3 +29,27 @@ legend("topleft", legend = c("Males", "Females"),
        col = c("blue", "red"), lty = 1)
 males$qx[71]
 females$qx[71]
+
+#adding lx column in the data
+males$lx <- 100000 * c(1, cumprod(1 - males$qx[-nrow(males)]))
+females$lx <- 100000 * c(1, cumprod(1 - females$qx[-nrow(females)]))
+
+head(males)
+
+#number of men alive at age 65 and 90
+males$lx[66]
+males$lx[91]
+
+#Cleaning data
+males$sex <- "Male"
+females$sex <- "Female"
+lifetable <- rbind(males, females)
+lifetable$period <- "2023-2025"
+dir.create("data/clean", recursive = TRUE)
+write.csv(lifetable, "data/clean/uk_life_table_2023_2025.csv", row.names = FALSE)
+head(lifetable)
+nrow(lifetable)
+#fixing the female column error
+#names(males)
+#names(females)
+#females$lx <- 100000 * c(1, cumprod(1 - females$qx[-nrow(females)]))
